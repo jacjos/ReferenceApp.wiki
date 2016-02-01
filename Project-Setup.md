@@ -35,7 +35,7 @@ Now that the basic project structure is created, lets add it to the SCM of choic
 2. Click on "Create Repository button. A .git directory gets created in the file system, at the selected location. Click on the Finish  button.
 3. At this stage the Git repository has been created and the projects/module have been linked/staged. You would be seeing a decorator suffix with each module/project name in Eclipse Project Explorer view indicating that it has been linked to the repo. To Commit the files, right click on the projects/modules --> Team --> Commit.Provide a commit message. Make sure to select all the files you would like to commit (or use the select all check box present)
 
-***Stage 3 : Adding the files to GitHub ***
+***Stage 3 : Adding the files to GitHub***
 
 1. Create a GitHub Repository - ReferenceApp in this example. Copy the repostory URL to the clipboard
 2. At step# 3 of Stage 2 above, instead of clicking on Commit button, Click on "Commit & Push". You will be prompted to enter the remote repo details. Since you had copied the GitHub Repo URL, it would automatically prefil the repo details. Enter the GitHub account details. Click on Next
