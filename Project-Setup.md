@@ -9,9 +9,9 @@ Also note that
 - I had not installed GIT separately (other than the EGit eclipse plugin) and hence the git commands were not available through windows command line.
 - Java version used was 1.7 (for those who are curious about that)
 
-With that, here is the **Step by Step Guide**
+With that, here is the ***Step by Step Guide***
 
-***Stage 1 : Creating the base project structure in Eclipse***
+**Stage 1 : Creating the base project structure in Eclipse**
 
 1. Open Eclipse. Select your Eclipse Workspace - D:/LunaWorkspace in this example
 2. Create the base Maven project (POM Project) - Right click on eclipse Project Explorer -->  New --> Other --> Maven Project
@@ -27,7 +27,7 @@ With that, here is the **Step by Step Guide**
 12. To add ReferenceAppBusiness module as a dependency for the ReferenceAppWeb module, open the pom.xml of ReferenceAppWeb and added the ReferenceAppBusiness as a dependency. Make sure to use the correct artifact details of ReferenceAppBusiness, while adding it as a dependency.
 13. At this point the basic structure of Reference Application is created. If you go to the file system, you can see that the 2 modules are placed inside the Parent Maven (POM) Project. However in eclipse Project Explorer view, you can see that the Modules are flattened out and can been seen at the same level as that of the Parent POM project. Also, if you expand the POM project you can see both the modules also appearing there as well. Dont worry, its not a copy, but the same source files/folders displayed in a convinient way by eclipse.
 
-***Stage 2 : Adding the Project and modules to local Git Repository***
+**Stage 2 : Adding the Project and modules to local Git Repository**
 
 Now that the basic project structure is created, lets add it to the SCM of choice - GIT in this case. Keep in mind that at this stage we are adding it to a GIT repository in your on local disk. (Remember GIT is a DVCS - Distributed Version Control System)
 
@@ -35,7 +35,7 @@ Now that the basic project structure is created, lets add it to the SCM of choic
 2. Click on "Create Repository button. A .git directory gets created in the file system, at the selected location. Click on the Finish  button.
 3. At this stage the Git repository has been created and the projects/module have been linked/staged. You would be seeing a decorator suffix with each module/project name in Eclipse Project Explorer view indicating that it has been linked to the repo. To Commit the files, right click on the projects/modules --> Team --> Commit.Provide a commit message. Make sure to select all the files you would like to commit (or use the select all check box present)
 
-***Stage 3 : Adding the files to GitHub***
+**Stage 3 : Adding the files to GitHub**
 
 1. Create a GitHub Repository - ReferenceApp in this example. Copy the repostory URL to the clipboard
 2. At step# 3 of Stage 2 above, instead of clicking on Commit button, Click on "Commit & Push". You will be prompted to enter the remote repo details. Since you had copied the GitHub Repo URL, it would automatically prefil the repo details. Enter the GitHub account details. Click on Next
