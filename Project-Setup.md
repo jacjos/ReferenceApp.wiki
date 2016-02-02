@@ -56,7 +56,7 @@ Now that the basic project structure is created, lets add it to the SCM of choic
 
 **Stage 4 : Configure Pull (Enable 2 way Sync)**
 
-This is based on [[http://stackoverflow.com/questions/8756006/eclipse-egit-push-to-remote-menu-choice-is-grayed-out/10662106#10662106 | this StackOverflow comment]]
+This is based on [this StackOverflow comment](http://stackoverflow.com/questions/8756006/eclipse-egit-push-to-remote-menu-choice-is-grayed-out/10662106#10662106)
 
 1. In Eclipse, open Git Perspective
 2. Go to the correct repo (ReferenceApp in this example) --> Remotes.
