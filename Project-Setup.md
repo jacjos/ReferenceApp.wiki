@@ -15,6 +15,7 @@ With that, here is the ***Step by Step Guide***
 
 1. Open Eclipse. Select your Eclipse Workspace - D:/LunaWorkspace in this example
 2. Create the base Maven project (POM Project) - Right click on eclipse Project Explorer -->  New --> Other --> Maven Project
+[[https://github.com/jacjos/ReferenceApp/blob/master/ReferenceAppPOM/Guide/Images/1_NewMavenProject_Location.png]]
 3. Here I am choosing a location outside my eclipse workspace - "D:\LunaProjects\ReferenceApp\ReferenceAppPOM". Make sure "Create a simple project (skip archetype selection) check box is selected. Click Next.
 4. On the next screen, enter the artifact details of the POM project. Make sure to select the packaging as "POM"
 5. Click finish.
